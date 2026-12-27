@@ -1,0 +1,491 @@
+<!DOCTYPE html><html lang="pt-BR" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grantista | Café para acompanhar o seu tempo</title>
+  <meta name="description" content="Conheça a Grantista, seus cafés e a forma de tornar cada pausa mais especial.">
+  <meta property="og:title" content="Grantista | Café para acompanhar o seu tempo">
+  <meta property="og:description" content="Conheça a Grantista, seus cafés e a forma de tornar cada pausa mais especial.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../../images/hero_ritual.jpg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2ba9dd7095b93d85===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'vermelho-grantista': '#C81E23',
+        'vermelho-texto': '#FF6B6E',
+        'grafite': '#16161A',
+        'prata': '#B8B8C0',
+        'branco': '#F4F4F5',
+        'primary': '#F4F4F5',
+        'on-primary': '#111113',
+        'primary-container': '#242429',
+        'on-primary-container': '#F4F4F5',
+        'secondary': '#B8B8C0',
+        'on-secondary': '#111113',
+        'secondary-container': '#242429',
+        'on-secondary-container': '#F4F4F5',
+        'tertiary': '#C81E23',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#4A1215',
+        'on-tertiary-container': '#FFDAD6',
+        'surface': '#0E0E10',
+        'surface-container-lowest': '#16161A',
+        'surface-container-low': '#1C1C21',
+        'surface-container': '#242429',
+        'surface-container-high': '#2E2E36',
+        'on-surface': '#F4F4F5',
+        'on-surface-variant': '#B8B8C0',
+        'outline': '#8E8E98',
+        'outline-variant': '#2E2E36',
+        'error': '#FF6B6E',
+        'on-error': '#111113',
+        'error-container': '#4A1215',
+        'on-error-container': '#FFDAD6',
+        'success': '#6EE7B7',
+        'on-success': '#0B291E',
+        'success-container': '#133A2A',
+        'on-success-container': '#D1FAE5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-surface text-on-surface font-body antialiased">
+
+  <!-- Cabeçalho compartilhado -->
+  <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+    <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm" aria-label="Grantista — Página inicial">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzaSLWUXbDZBEot-e9qeHbHlTzdp_IMQ9Y_KYSEvuqGCtIrq2BFywOg6ahLiXE_q2M7Z2VPBm7AFWAqSmRP7R2kydyT_4pgVn065AyDj-kn8nvpl-0pfuYmP2SaXnNIBv_6DO_UYZxny0YonW2pw_lumWBRsY_SaqFk9mEVd3FWUJEZ9fy9zL97o0K3Ry6nUq3IHNLdhOW__B4S4A9AnXdHU-V55ZjKy8EXWaBu7Q-nn5i7NUOPloQVg" alt="Logo Grantista" class="h-10 w-auto object-contain" data-stitch-original-src="8a1a2d9f228a7ea8===../../uploads/logo-3d-grantista-malwares-e-grumitos-ad5616.png">
+        <span class="font-display text-headline-sm text-on-surface tracking-tight" data-design-text-token="headline-sm">Grantista</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Navegação principal">
+        <a href="../home/Home.html" aria-current="page" class="font-label text-label-lg text-on-surface border-b-2 border-tertiary pb-1 transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+          <span data-design-text-token="label-lg">Início</span>
+        </a>
+        <a href="../sobre/Sobre.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+          <span data-design-text-token="label-lg">Sobre</span>
+        </a>
+        <a href="../produtos/Produtos.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+          <span data-design-text-token="label-lg">Produtos</span>
+        </a>
+        <a href="../contato/Contato.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+          <span data-design-text-token="label-lg">Contato</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm md:hidden">
+        <!-- COMPONENT: button-icon -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu móvel -->
+    <nav id="mobile-menu" class="md:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-lg py-gutter-lg" aria-label="Navegação móvel" hidden>
+      <div class="flex flex-col gap-gutter-md">
+        <a href="../home/Home.html" aria-current="page" class="font-label text-label-lg text-vermelho-texto py-gutter-xs border-b border-outline-variant">
+          <span data-design-text-token="label-lg">Início</span>
+        </a>
+        <a href="../sobre/Sobre.html" class="font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">
+          <span data-design-text-token="label-lg">Sobre</span>
+        </a>
+        <a href="../produtos/Produtos.html" class="font-label text-label-lg text-on-surface py-gutter-xs border-b border-outline-variant">
+          <span data-design-text-token="label-lg">Produtos</span>
+        </a>
+        <a href="../contato/Contato.html" class="font-label text-label-lg text-on-surface py-gutter-xs">
+          <span data-design-text-token="label-lg">Contato</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <!-- 1. Hero -->
+    <section class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm self-start rounded-full border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-xs">
+            <span class="w-2 h-2 rounded-full bg-secondary" aria-hidden="true"></span>
+            <span class="font-label text-label-sm text-secondary uppercase tracking-wider" data-design-text-token="label-sm">Café para acompanhar o seu tempo</span>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+            Seu ritual começa aqui.
+          </h1>
+
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Cafés escolhidos para transformar pequenos momentos em pausas que fazem sentido.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <!-- COMPONENT: button-primary -->
+            <a href="../produtos/Produtos.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-tertiary text-on-tertiary px-gutter-lg py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-tertiary-container hover:text-on-tertiary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-lg">Conheça nossos produtos</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="../sobre/Sobre.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-primary bg-surface-container-lowest text-primary px-gutter-lg py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-lg">Sobre a Grantista</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="rounded-lg border border-outline-variant bg-surface-container-lowest p-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMXInBN7oKKsHpvG0wKnbHGQY_khBKbMRhVoG6zRhxWLg8Ndv8sEGEdcjmrBabmie-GonGg50fZnNwl-TAfzSYpPVfzwPRJa02_3i8ltNf45eiFZsUKFpPIKLSGYQPENLa2ZlL0LoXo3UISyYbpbhNfq4dlOALjHkSZrthKpKYvuJCFafboPt-uJThTLs5i7rlKlq-aLYF5hIUQ1s_qZ0l24J8nSUXwOonZeeEgrsenO3Kig" alt="Xícara artesanal de café passado sobre mesa de pedra e madeira sob luz natural da manhã, ao lado de grãos torrados e embalagem em tom creme" class="w-full aspect-[16/10] object-cover rounded-md" data-stitch-original-src="55d4ff23a2082acd===../../images/hero_ritual.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Apresentação curta da Grantista -->
+    <section class="border-y border-outline-variant bg-surface-container-lowest">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-start">
+          <div class="md:col-span-4">
+            <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">A marca</span>
+          </div>
+          <div class="md:col-span-8 flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Café pensado com calma, para fazer parte do seu dia.
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              A Grantista nasce do desejo de aproximar o cuidado no preparo da simplicidade de uma boa pausa. Sem pressa e sem excessos, selecionamos cafés para quem valoriza aroma, presença e conforto em cada xícara.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Produtos em destaque -->
+    <section class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Vitrine editorial</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Escolhas para o seu preparo
+          </h2>
+        </div>
+        <a href="../produtos/Produtos.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-vermelho-texto hover:text-primary transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+          <span data-design-text-token="label-lg">Ver catálogo completo</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary">
+          <div class="p-gutter-sm pb-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWVYO9HOLA4S2n6Z6QozX91dCac4S86u9LYoTe6hGHPUv66I49b6bkCrv1gVdB37aQFuJ7Q192lAiKvSJKUjGeNREjsQE9zP5BsOmWeDg6TJDHzeKqLmAUNZ_I2J6Mn35fXkJzyWgLKP0AGbD8T_nvQSg-JszClJu6Ahyj6LYiAwkHgzkAyK6PcDIyQcvreKyo2NrKH7VTdadmBxO7kBTE5RluNhEz-UbIdOvrQOOrTZDtMVue3w" alt="Embalagem minimalista em papel creme ao lado de grãos de café torrados sobre pedra natural" class="w-full aspect-[4/3] object-cover rounded-sm" data-stitch-original-src="fd72eeba6e0068c5===../../images/produto_graos.jpg">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs border-b border-outline-variant pb-gutter-xs">
+                <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Café em grãos</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Peso a definir</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Seleção em Grãos</h3>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Para moer na hora e acompanhar diferentes métodos de preparo em casa.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <a href="../produtos/Produtos.html" class="font-label text-label-md text-vermelho-texto hover:text-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Ver produto</span>
+              </a>
+              <span class="material-symbols-outlined text-title-md text-vermelho-texto" aria-hidden="true">arrow_forward</span>
+            </footer>
+          </div>
+        </article>
+
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary">
+          <div class="p-gutter-sm pb-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEBnhbfhY9fzrLIHOtA7nU7vds81ZkI2hA6jtEOe4FSI87HpekWv2ifq9ERSK1CJXoQ9Ugt4eXlCoE8sAcVQ14PM5jLhrFZQfi6xEOZS_PTNImCEF6zBIRAKaUvlclAGlx0NlQaNi30FPpIYmaLj4YcZVNhbKGs1AboyxW96DUuDSoNKjRAb_aqaYfKKS2lvIkTXFCkcZbKhOh03J_YyYMCQ_IzjqznqnPRUwUfWRTD-8ZyJ568Q" alt="Café moído em tigela de cerâmica artesanal ao lado de recipiente verde oliva sobre madeira" class="w-full aspect-[4/3] object-cover rounded-sm" data-stitch-original-src="79f28225ac5ff03b===../../images/produto_moido.jpg">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs border-b border-outline-variant pb-gutter-xs">
+                <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Café moído</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Peso a definir</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Moagem de Rotina</h3>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Praticidade e aroma preservado para a pausa do café passado no dia a dia.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <a href="../produtos/Produtos.html" class="font-label text-label-md text-vermelho-texto hover:text-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Ver produto</span>
+              </a>
+              <span class="material-symbols-outlined text-title-md text-vermelho-texto" aria-hidden="true">arrow_forward</span>
+            </footer>
+          </div>
+        </article>
+
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary">
+          <div class="p-gutter-sm pb-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcBg6uj0zzgak5PQK6CBYgfVnuXC4Uz9JzafG6XmdBXbu_Gy9IxCwKNVIGSv6DBc7bY8ZsqyNVv4eQxxF3JKz56T2SRyGytoKHOCz_eA63FfJJxGW2eEylkEA8IycpU_GvtLa1SazIWnP09pAm9xSyKr5GRcxXHZSLKDV83F5CrZ2hC6s1ZhMLrR1RGabBFuwZn07YT6tOq9CV0Qr2W2UoFPCgR7TXKqnG3T3U7NFjRLXISl4" alt="Caixa de presente com caneca de cerâmica, embalagem de café e pano de linho sobre pedra clara" class="w-full aspect-[4/3] object-cover rounded-sm" data-stitch-original-src="a72f3a7d59f4591e===../../images/produto_kit.jpg">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs border-b border-outline-variant pb-gutter-xs">
+                <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Kits e presentes</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Composição editável</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Caixa de Ritual</h3>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Combinação pensada para presentear com afeto e convidar alguém a desacelerar.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <a href="../produtos/Produtos.html" class="font-label text-label-md text-vermelho-texto hover:text-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Ver produto</span>
+              </a>
+              <span class="material-symbols-outlined text-title-md text-vermelho-texto" aria-hidden="true">arrow_forward</span>
+            </footer>
+          </div>
+        </article>
+
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary">
+          <div class="p-gutter-sm pb-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9khdn-Ak2vrFjJyJIyof22pGdpfYqz6m11CKL41GXulMPBeLw3bxQ_-F1-8B9mca8d8YINM0jmQTNObvGVThq3W2Hg5Q13rMMDkNc0KOSStX0UzsshHZal0DnQZcnpVjZbWxFS65jW78IclpB7JSk7ZXFDhLyXaad0oXl9WB8dZWq1Un7G656kyCBtAuLUBitH_1EjHexZU1eDEzzxYFFlxDGliMd6g2rSGtgVGkcTvU--GHW7LpKD2YW" alt="Coador de cerâmica artesanal sobre jarra combinando em mesa de linho claro" class="w-full aspect-[4/3] object-cover rounded-sm" data-stitch-original-src="bdda88d0aa7d5eed===../../images/produto_acessorio.jpg">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs border-b border-outline-variant pb-gutter-xs">
+                <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Acessórios</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Detalhes a definir</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Peças de Preparo</h3>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Cerâmica e utensílios simples que tornam o momento de passar o café mais prazeroso.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <a href="../produtos/Produtos.html" class="font-label text-label-md text-vermelho-texto hover:text-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Ver produto</span>
+              </a>
+              <span class="material-symbols-outlined text-title-md text-vermelho-texto" aria-hidden="true">arrow_forward</span>
+            </footer>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Bloco sobre cuidado e qualidade -->
+    <section class="border-y border-outline-variant bg-surface-container-low">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6">
+            <div class="rounded-lg border border-outline-variant bg-surface-container-lowest p-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwovQMQ-zktN3ct1CzJ6Xrk70juTLqwmkXMWKA2EWYfddAD2udmntf-jGomWEqubQouXxxZS5Syuhf12iU7Fp39_7XaGvfd6BS3qr0DA7zxbecuPJ5YMKHVfPIBD9voPZUEfyqtcj4Ox005h0vKh-CvSwJck5AnKisaw53HGk9_yI1eKKuc2uivt8NTz4rfmGjCrvSz-2wKJD9pRERbMLvB0EmfSMffg-G5Q_PJfB7A_vdBiWz" alt="Mãos servindo água quente em coador de cerâmica sobre bancada de madeira em luz natural" class="w-full aspect-[4/3] object-cover rounded-md" data-stitch-original-src="2dcd341499db30f8===../../images/sobre_preparo.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Cuidado e qualidade</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Do respeito à origem ao tempo da xícara.
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              Acreditamos em um café tratado com atenção em cada etapa. Da seleção cuidadosa à forma como chega até a sua mesa, cada detalhe existe para preservar o aroma e convidar à presença.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col rounded-md border border-outline-variant bg-surface-container-lowest p-gutter-md gap-gutter-xs">
+                <header class="border-b border-outline-variant pb-gutter-xs">
+                  <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Escolha atenta</h3>
+                </header>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  Seleção pensada para equilibrar sabor, doçura natural e conforto no paladar.
+                </p>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col rounded-md border border-outline-variant bg-surface-container-lowest p-gutter-md gap-gutter-xs">
+                <header class="border-b border-outline-variant pb-gutter-xs">
+                  <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Preparo próximo</h3>
+                </header>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  Feito para funcionar bem no seu ritmo, sem regras complicadas.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Frase de marca em destaque -->
+    <section class="max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl py-section-lg text-center">
+      <blockquote class="flex flex-col items-center gap-gutter-md">
+        <span class="font-label text-label-sm text-secondary uppercase tracking-widest" data-design-text-token="label-sm">Grantista</span>
+        <p class="font-display italic text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          “Um bom café não acelera o dia — ele devolve o tempo para você.”
+        </p>
+      </blockquote>
+    </section>
+
+    <!-- 6. Chamada final para contato -->
+    <section class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl pb-section-lg">
+      <div class="rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface p-gutter-xl md:p-section-sm flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm max-w-prose">
+          <span class="font-label text-label-sm text-vermelho-texto uppercase tracking-wider" data-design-text-token="label-sm">Atendimento próximo</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Quer conhecer melhor nossos cafés?
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Converse com a nossa equipe para tirar dúvidas, solicitar informações sobre o catálogo ou fazer um pedido.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+          <a href="../contato/Contato.html" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-tertiary text-on-tertiary px-gutter-lg py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-tertiary-container hover:text-on-tertiary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg">Falar com a Grantista</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé compartilhado -->
+  <footer class="border-t border-outline-variant bg-surface-container-lowest">
+    <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline-variant">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">Grantista</span>
+          <p class="font-body text-body-sm text-on-surface-variant max-w-prose" data-design-text-token="body-sm">
+            Café para acompanhar o seu tempo. Marca brasileira dedicada ao cuidado, ao aroma e às boas pausas do dia.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm text-secondary uppercase tracking-wider" data-design-text-token="label-sm">Navegação</span>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li><a href="../home/Home.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Início</a></li>
+            <li><a href="../sobre/Sobre.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Sobre</a></li>
+            <li><a href="../produtos/Produtos.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Produtos</a></li>
+            <li><a href="../contato/Contato.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm text-secondary uppercase tracking-wider" data-design-text-token="label-sm">Canais</span>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li>
+              <a href="https://www.instagram.com/grantista/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">
+                Instagram (@grantista)
+              </a>
+            </li>
+            <li><a href="../contato/Contato.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">WhatsApp (canal configurável)</a></li>
+            <li><a href="../contato/Contato.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">E-mail (canal configurável)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© Grantista. Todos os direitos reservados.</p>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Brasil — Feito para pausas reais.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.hasAttribute('hidden');
+          if (isHidden) {
+            menu.removeAttribute('hidden');
+            toggle.setAttribute('aria-expanded', 'true');
+            toggle.setAttribute('aria-label', 'Fechar menu de navegação');
+          } else {
+            menu.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
